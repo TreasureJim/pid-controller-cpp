@@ -1,0 +1,8 @@
+CompileFlags: 
+  Add: [-std=c++23]
+
+Style:
+  BasedOnStyle: LLVM  # start from a base style
+  UseTab: Always      # Use tabs for indentation
+  IndentWidth: 4      # Visual width of one tab
+  TabWidth: 4         # Actual width of tab character

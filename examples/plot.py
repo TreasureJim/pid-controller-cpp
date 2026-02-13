@@ -34,9 +34,6 @@ def main():
         # Show the plot
         plt.show()
         
-        print(f"Successfully plotted {len(values)} data points")
-        print(f"Range: {min(values):.3f} to {max(values):.3f}")
-        
     except FileNotFoundError:
         print(f"Error: File '{filename}' not found")
         sys.exit(1)
